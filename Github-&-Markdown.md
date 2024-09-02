@@ -1,4 +1,8 @@
-## Student repository locations
+## Github: General overview
+
+https://github.com/Berkeley-MDes/github-starter-course 
+
+## Github: Student repository locations
 
 Locate your personal repository [here](https://classroom.github.com/a/bpq-ykR3)
 
