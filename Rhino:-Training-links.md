@@ -7,20 +7,19 @@
 
 [Navigation and Display in Rhino](https://www.youtube.com/watch?v=io-dr3NdSaE&list=PLWIvZT_UEpWXp1ZYFiQ01w2nf4HApO09t&index=2)
 
-## MDes specific
+## MDes-centric
 
 [Kyle Steinfeld's Rhino Tutorials](https://bcourses.berkeley.edu/courses/1494911) (architecture focused)
 
-## Rhino 7
+## Rhino 7 (Requires LinkedIn Learning authentication)
 
 [Introducing Rhino 7](https://www.linkedin.com/learning/introducing-rhino-7/quick-start?u=42798068)
 
 [Rhino 7 essential training](https://www.linkedin.com/learning/rhino-7-essential-training/rhino-essentials?u=42798068)
 
-## Rhino general training
+## Rhino general training (requires LinkedIn Learning authentication):
 
 [Rhino: Modeling for 3d printing](https://www.linkedin.com/learning/rhino-modeling-for-3d-printing/modeling-for-3d-printing-in-rhino?u=42798068)
-
 
 [Rhino: From Curves to Surfaces](https://www.linkedin.com/learning/rhino-from-curves-to-surfaces/making-complex-forms-from-simpler-forms?u=42798068)
 
@@ -28,27 +27,27 @@
 
 [Rhino: Analysis and Modeling Techniques](https://www.linkedin.com/learning/rhino-analysis-and-modeling-techniques/get-great-rhino-models-every-time?u=42798068)
 
-## Rhino and electronics
+## Rhino and electronics (requires LinkedIn Learning authentication)
 
 [Rhino: Designing for Consumer Electronics](https://www.linkedin.com/learning/rhino-designing-for-consumer-electronics/welcome?u=42798068)
 
-## Rhino and Architecture
+## Rhino and Architecture (requires LinkedIn Learning authentication)
 
 [Rhino: Architectural Interior & Detail](https://www.linkedin.com/learning/rhino-architectural-interior-detail/welcome?u=42798068)
 
 [Architectural Site & Envelope in Rhino](https://www.linkedin.com/learning/architectural-site-envelope-in-rhino/welcome?u=42798068)
 
-## Rhino and Furniture 
+## Rhino and Furniture (requires LinkedIn Learning authentication)
 
 [Rhino: Furniture Design](https://www.linkedin.com/learning/rhino-furniture-design/welcome?u=42798068)
 
 ---
 
-## Grasshopper: Primer
+## Grasshopper: Primer 
 
 [The Grasshopper Primer, 3rd Edition](https://aae280.files.wordpress.com/2014/10/mode-lab-grasshopper-primer-third-edition.pdf)
 
-## Grasshopper: LinkedIn learning
+## Grasshopper (requires LinkedIn Learning authentication)
 
 [Learning Grasshopper](https://www.linkedin.com/learning/learning-grasshopper/want-to-create-and-edit-complex-forms?u=42798068)
 
