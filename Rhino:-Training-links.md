@@ -8,21 +8,19 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 
 [An overview of the Rhino 8 for Windows user interface](https://vimeo.com/58212839) 
 
+[Navigation and Display in Rhino](https://www.youtube.com/watch?v=io-dr3NdSaE&list=PLWIvZT_UEpWXp1ZYFiQ01w2nf4HApO09t&index=2)
+
 [Grasshopper: Getting Started (David Rutten)](https://vimeopro.com/rhino/grasshopper-getting-started-by-david-rutten)
 
-## Rhino 8 
+## Rhino 8 (covers new features as of 2024 release)
 
 [Compilation playlist of new features in Rhino 8](https://www.youtube.com/watch?v=pwAqZH9b85E&list=PLWIvZT_UEpWXs6niI0BiWz2xMg0bHbEfs&ab_channel=Rhinoceros3d)
 
-## Rhino 7 (mostly LinkedIn Learning)
-
-[Navigation and Display in Rhino](https://www.youtube.com/watch?v=io-dr3NdSaE&list=PLWIvZT_UEpWXp1ZYFiQ01w2nf4HApO09t&index=2)
+## Rhino general training (LinkedIn Learning)
 
 [Introducing Rhino 7](https://www.linkedin.com/learning/introducing-rhino-7/quick-start?u=42798068)
 
 [Rhino 7 essential training](https://www.linkedin.com/learning/rhino-7-essential-training/rhino-essentials?u=42798068)
-
-## Rhino general training (LinkedIn Learning):
 
 [Rhino: Modeling for 3d printing](https://www.linkedin.com/learning/rhino-modeling-for-3d-printing/modeling-for-3d-printing-in-rhino?u=42798068)
 
