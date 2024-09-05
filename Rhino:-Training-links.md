@@ -6,7 +6,7 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 
 [Overview of the Rhino 7 for Windows User Interface](https://www.youtube.com/watch?v=V67fq8eCY8A&list=PLWIvZT_UEpWXp1ZYFiQ01w2nf4HApO09t&index=1)
 
-[Overview of new features in Rhino 8](https://www.youtube.com/watch?v=pwAqZH9b85E&list=PLWIvZT_UEpWXs6niI0BiWz2xMg0bHbEfs&ab_channel=Rhinoceros3d)
+[Compilation playlist of new features in Rhino 8](https://www.youtube.com/watch?v=pwAqZH9b85E&list=PLWIvZT_UEpWXs6niI0BiWz2xMg0bHbEfs&ab_channel=Rhinoceros3d)
 
 [Navigation and Display in Rhino](https://www.youtube.com/watch?v=io-dr3NdSaE&list=PLWIvZT_UEpWXp1ZYFiQ01w2nf4HApO09t&index=2)
 
