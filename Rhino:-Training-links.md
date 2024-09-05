@@ -1,20 +1,27 @@
 Below you will find a suite of tutorials that may be useful in either an introduction or expansion of your knowledge of Rhino and Grasshopper.  Note that many of the tutorials listed require a LinkedIn Learning authentication, which can be obtained [here](https://hr.berkeley.edu/linkedin-learning) via Calnet / UC affiliation. 
 
-## Rhino 7 Quick Start: YouTube Videos from Rhinoceros3d
+
+
+
+## Rhino Interface & Learning Grasshopper:  Getting Started
 
 [An overview of the Rhino 8 for Mac user interface](https://vimeo.com/644130274)
 
 [An overview of the Rhino 8 for Windows user interface](https://vimeo.com/58212839) 
 
-[Compilation playlist of new features in Rhino 8](https://www.youtube.com/watch?v=pwAqZH9b85E&list=PLWIvZT_UEpWXs6niI0BiWz2xMg0bHbEfs&ab_channel=Rhinoceros3d)
-
-[Navigation and Display in Rhino](https://www.youtube.com/watch?v=io-dr3NdSaE&list=PLWIvZT_UEpWXp1ZYFiQ01w2nf4HApO09t&index=2)
+[Grasshopper: Getting Started (David Rutten)](https://vimeopro.com/rhino/grasshopper-getting-started-by-david-rutten)
 
 ## MDes-centric
 
 [Kyle Steinfeld's Rhino Tutorials](https://bcourses.berkeley.edu/courses/1494911) (architecture focused)
 
-## Rhino 7 (LinkedIn Learning)
+## Rhino 8 
+
+[Compilation playlist of new features in Rhino 8](https://www.youtube.com/watch?v=pwAqZH9b85E&list=PLWIvZT_UEpWXs6niI0BiWz2xMg0bHbEfs&ab_channel=Rhinoceros3d)
+
+## Rhino 7 (mostly LinkedIn Learning)
+
+[Navigation and Display in Rhino](https://www.youtube.com/watch?v=io-dr3NdSaE&list=PLWIvZT_UEpWXp1ZYFiQ01w2nf4HApO09t&index=2)
 
 [Introducing Rhino 7](https://www.linkedin.com/learning/introducing-rhino-7/quick-start?u=42798068)
 
@@ -67,8 +74,6 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 [Grasshopper and Rhino: Python Scripting](https://www.linkedin.com/learning/grasshopper-and-rhino-python-scripting/welcome?u=42798068)
 
 ## Grasshopper: Rhino3d recommended basics
-
-[Grasshopper: Getting Started (David Rutten)](https://vimeopro.com/rhino/grasshopper-getting-started-by-david-rutten)
 
 [Individualized Production in Architecture (RWTH Aachen)](https://www.youtube.com/watch?v=F5-9AcM9DFE&list=PL-h1dAD1GdifZq-dqCcGmVYjHEkGNIPW_)
 
