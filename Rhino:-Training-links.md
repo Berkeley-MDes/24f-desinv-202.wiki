@@ -4,7 +4,7 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 
 [An overview of the Rhino 8 for Mac user interface](https://vimeo.com/644130274)
 
-[Overview of the Rhino 7 for Windows User Interface](https://www.youtube.com/watch?v=V67fq8eCY8A&list=PLWIvZT_UEpWXp1ZYFiQ01w2nf4HApO09t&index=1)
+[An overview of the Rhino 8 for Windows user interface](https://vimeo.com/58212839) 
 
 [Compilation playlist of new features in Rhino 8](https://www.youtube.com/watch?v=pwAqZH9b85E&list=PLWIvZT_UEpWXs6niI0BiWz2xMg0bHbEfs&ab_channel=Rhinoceros3d)
 
