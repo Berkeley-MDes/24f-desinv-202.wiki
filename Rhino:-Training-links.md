@@ -1,3 +1,4 @@
+Below you will find a suite of tutorials that may be useful in either an introduction or expansion of your knowledge of Rhino and Grasshopper.  Note that many of the tutorials listed require a LinkedIn Learning authentication, which can be obtained [here](https://hr.berkeley.edu/linkedin-learning) via Calnet / UC affiliation. 
 
 ## Rhino 7 Quick Start: YouTube Videos from Rhinoceros3d
 
@@ -11,7 +12,7 @@
 
 [Kyle Steinfeld's Rhino Tutorials](https://bcourses.berkeley.edu/courses/1494911) (architecture focused)
 
-## Rhino 7 (Requires LinkedIn Learning authentication)
+## Rhino 7 (LinkedIn Learning)
 
 [Introducing Rhino 7](https://www.linkedin.com/learning/introducing-rhino-7/quick-start?u=42798068)
 
@@ -27,17 +28,17 @@
 
 [Rhino: Analysis and Modeling Techniques](https://www.linkedin.com/learning/rhino-analysis-and-modeling-techniques/get-great-rhino-models-every-time?u=42798068)
 
-## Rhino and electronics (requires LinkedIn Learning authentication)
+## Rhino and electronics (LinkedIn Learning)
 
 [Rhino: Designing for Consumer Electronics](https://www.linkedin.com/learning/rhino-designing-for-consumer-electronics/welcome?u=42798068)
 
-## Rhino and Architecture (requires LinkedIn Learning authentication)
+## Rhino and Architecture (LinkedIn Learning)
 
 [Rhino: Architectural Interior & Detail](https://www.linkedin.com/learning/rhino-architectural-interior-detail/welcome?u=42798068)
 
 [Architectural Site & Envelope in Rhino](https://www.linkedin.com/learning/architectural-site-envelope-in-rhino/welcome?u=42798068)
 
-## Rhino and Furniture (requires LinkedIn Learning authentication)
+## Rhino and Furniture (LinkedIn Learning)
 
 [Rhino: Furniture Design](https://www.linkedin.com/learning/rhino-furniture-design/welcome?u=42798068)
 
@@ -47,7 +48,7 @@
 
 [The Grasshopper Primer, 3rd Edition](https://aae280.files.wordpress.com/2014/10/mode-lab-grasshopper-primer-third-edition.pdf)
 
-## Grasshopper (requires LinkedIn Learning authentication)
+## Grasshopper (LinkedIn Learning)
 
 [Learning Grasshopper](https://www.linkedin.com/learning/learning-grasshopper/want-to-create-and-edit-complex-forms?u=42798068)
 
