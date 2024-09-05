@@ -12,7 +12,7 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 
 [Grasshopper: Getting Started (David Rutten)](https://vimeopro.com/rhino/grasshopper-getting-started-by-david-rutten)
 
-## Rhino 8 (covers new features as of 2024 release)
+## Rhino 8 (new features as of 2024 release)
 
 [Compilation playlist of new features in Rhino 8](https://www.youtube.com/watch?v=pwAqZH9b85E&list=PLWIvZT_UEpWXs6niI0BiWz2xMg0bHbEfs&ab_channel=Rhinoceros3d)
 
