@@ -1,8 +1,5 @@
 Below you will find a suite of tutorials that may be useful in either an introduction or expansion of your knowledge of Rhino and Grasshopper.  Note that many of the tutorials listed require a LinkedIn Learning authentication, which can be obtained [here](https://hr.berkeley.edu/linkedin-learning) via Calnet / UC affiliation. 
 
-
-
-
 ## Rhino Interface & Learning Grasshopper:  Getting Started
 
 [An overview of the Rhino 8 for Mac user interface](https://vimeo.com/644130274)
@@ -10,10 +7,6 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 [An overview of the Rhino 8 for Windows user interface](https://vimeo.com/58212839) 
 
 [Grasshopper: Getting Started (David Rutten)](https://vimeopro.com/rhino/grasshopper-getting-started-by-david-rutten)
-
-## MDes-centric
-
-[Kyle Steinfeld's Rhino Tutorials](https://bcourses.berkeley.edu/courses/1494911) (architecture focused)
 
 ## Rhino 8 
 
@@ -43,6 +36,8 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 
 ## Rhino and Architecture (LinkedIn Learning)
 
+[Kyle Steinfeld's Rhino Tutorials](https://bcourses.berkeley.edu/courses/1494911) (architecture focused)
+
 [Rhino: Architectural Interior & Detail](https://www.linkedin.com/learning/rhino-architectural-interior-detail/welcome?u=42798068)
 
 [Architectural Site & Envelope in Rhino](https://www.linkedin.com/learning/architectural-site-envelope-in-rhino/welcome?u=42798068)
@@ -65,19 +60,21 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 
 [Grasshopper and Rhino: C# Scripting](https://www.linkedin.com/learning/grasshopper-and-rhino-c-sharp-scripting/pushing-grasshopper-with-c-sharp?u=42798068)
 
-[Grasshopper: Generative Design for Architecture](https://www.linkedin.com/learning/grasshopper-generative-design-for-architecture/cyborg-designers?u=42798068)
-
 [Learning Algorithmic Design with Grasshopper](https://www.linkedin.com/learning/learning-algorithmic-design-with-grasshopper/harnessing-the-power-of-parametric-design-in-grasshopper?u=42798068)
 
 [Grasshopper and Rhino: Python Scripting](https://www.linkedin.com/learning/grasshopper-and-rhino-python-scripting/welcome?u=42798068)
 
 ## Grasshopper: Rhino3d recommended basics
 
-[Individualized Production in Architecture (RWTH Aachen)](https://www.youtube.com/watch?v=F5-9AcM9DFE&list=PL-h1dAD1GdifZq-dqCcGmVYjHEkGNIPW_)
-
 [Grasshopper Tutorials for Beginners (The Different Design)](https://www.youtube.com/playlist?list=PLIfg3sUCgQXDd9i4RGsFzrq4trTwuAkM0)
 
 [Jump Start Grasshopper (Rajaa Issa)](https://vimeo.com/showcase/9410915)
+
+## Grasshopper: Architecture-focused
+
+[Individualized Production in Architecture (RWTH Aachen)](https://www.youtube.com/watch?v=F5-9AcM9DFE&list=PL-h1dAD1GdifZq-dqCcGmVYjHEkGNIPW_)
+
+[Grasshopper: Generative Design for Architecture](https://www.linkedin.com/learning/grasshopper-generative-design-for-architecture/cyborg-designers?u=42798068)
 
 ## Grasshopper: ParaCourse
 
