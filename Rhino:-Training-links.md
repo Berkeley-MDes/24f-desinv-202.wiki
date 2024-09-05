@@ -1,5 +1,7 @@
 Below you will find a suite of tutorials that may be useful in either an introduction or expansion of your knowledge of Rhino and Grasshopper.  Note that many of the tutorials listed require a LinkedIn Learning authentication, which can be obtained [here](https://hr.berkeley.edu/linkedin-learning) via Calnet / UC affiliation. 
 
+---
+
 ## Rhino Interface & Learning Grasshopper:  Getting Started
 
 [An overview of the Rhino 8 for Mac user interface](https://vimeo.com/644130274)
