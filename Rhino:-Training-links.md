@@ -53,11 +53,9 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 
 ---
 
-## Grasshopper: Primer 
+## Grasshopper general training (LinkedIn Learning)
 
 [The Grasshopper Primer, 3rd Edition](https://aae280.files.wordpress.com/2014/10/mode-lab-grasshopper-primer-third-edition.pdf)
-
-## Grasshopper (LinkedIn Learning)
 
 [Learning Grasshopper](https://www.linkedin.com/learning/learning-grasshopper/want-to-create-and-edit-complex-forms?u=42798068)
 
