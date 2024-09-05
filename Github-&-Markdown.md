@@ -29,3 +29,5 @@ Generate your personal repository [via this link](https://classroom.github.com/a
 - [Nida Khan's career-oriented suggestions for styling](https://www.sitepoint.com/github-profile-readme/)
 
 - [How to include an inline YouTube link with an image thumbnail in Github-flavored Markdown](https://stackoverflow.com/a/16079387/226055)
+
+- [Tip on how to center an image](https://stackoverflow.com/questions/12090472/how-do-i-center-an-image-in-the-readme-md-file-on-github)
