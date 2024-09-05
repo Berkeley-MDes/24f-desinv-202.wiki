@@ -18,7 +18,7 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 
 [Rhino 7 essential training](https://www.linkedin.com/learning/rhino-7-essential-training/rhino-essentials?u=42798068)
 
-## Rhino general training (requires LinkedIn Learning authentication):
+## Rhino general training (LinkedIn Learning):
 
 [Rhino: Modeling for 3d printing](https://www.linkedin.com/learning/rhino-modeling-for-3d-printing/modeling-for-3d-printing-in-rhino?u=42798068)
 
