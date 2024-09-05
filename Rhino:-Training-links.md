@@ -64,7 +64,7 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 
 [Learning Algorithmic Design with Grasshopper](https://www.linkedin.com/learning/learning-algorithmic-design-with-grasshopper/harnessing-the-power-of-parametric-design-in-grasshopper?u=42798068)
 
-Grasshopper: Extending with code
+## Grasshopper: Extending with code
 
 [Grasshopper and Rhino: C# Scripting](https://www.linkedin.com/learning/grasshopper-and-rhino-c-sharp-scripting/pushing-grasshopper-with-c-sharp?u=42798068)
 
