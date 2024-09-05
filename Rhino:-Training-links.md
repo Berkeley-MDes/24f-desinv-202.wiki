@@ -12,6 +12,10 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 
 [Grasshopper: Getting Started (David Rutten)](https://vimeopro.com/rhino/grasshopper-getting-started-by-david-rutten)
 
+[Jump Start Grasshopper (Rajaa Issa)](https://vimeo.com/showcase/9410915)
+
+[Grasshopper Tutorials for Beginners (The Different Design)](https://www.youtube.com/playlist?list=PLIfg3sUCgQXDd9i4RGsFzrq4trTwuAkM0)
+
 ## Rhino 8 (new features as of 2024 release)
 
 [Compilation playlist of new features in Rhino 8](https://www.youtube.com/watch?v=pwAqZH9b85E&list=PLWIvZT_UEpWXs6niI0BiWz2xMg0bHbEfs&ab_channel=Rhinoceros3d)
@@ -58,17 +62,13 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 
 [Grasshopper Essential Training](https://www.linkedin.com/learning/grasshopper-essential-training/welcome?u=42798068)
 
-[Grasshopper and Rhino: C# Scripting](https://www.linkedin.com/learning/grasshopper-and-rhino-c-sharp-scripting/pushing-grasshopper-with-c-sharp?u=42798068)
-
 [Learning Algorithmic Design with Grasshopper](https://www.linkedin.com/learning/learning-algorithmic-design-with-grasshopper/harnessing-the-power-of-parametric-design-in-grasshopper?u=42798068)
 
+Grasshopper: Extending with code
+
+[Grasshopper and Rhino: C# Scripting](https://www.linkedin.com/learning/grasshopper-and-rhino-c-sharp-scripting/pushing-grasshopper-with-c-sharp?u=42798068)
+
 [Grasshopper and Rhino: Python Scripting](https://www.linkedin.com/learning/grasshopper-and-rhino-python-scripting/welcome?u=42798068)
-
-## Grasshopper: Rhino3d recommended basics
-
-[Grasshopper Tutorials for Beginners (The Different Design)](https://www.youtube.com/playlist?list=PLIfg3sUCgQXDd9i4RGsFzrq4trTwuAkM0)
-
-[Jump Start Grasshopper (Rajaa Issa)](https://vimeo.com/showcase/9410915)
 
 ## Grasshopper: architecture-focused
 
