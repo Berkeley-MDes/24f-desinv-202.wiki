@@ -10,7 +10,7 @@ Generate your personal repository [via this link](https://classroom.github.com/a
 
 ## Github Markdown info
 
-[Markdown](https://en.wikipedia.org/wiki/Markdown) is a lightweight markup language for creating formatted text using a plain-text editor.  It is the mode of formatting that we ask you to engage in during this course, and allows for styling text that you submit your [weekly progress reports](https://github.com/Berkeley-MDes/desinv-202/wiki/3.0-Weekly-Submissions) in.  
+[Markdown](https://en.wikipedia.org/wiki/Markdown) is a lightweight markup language for creating formatted text using a plain-text editor.  It is the mode of formatting that we ask you to engage in during this course, and allows for styling text that you submit your [weekly progress reports](https://github.com/Berkeley-MDes/24f-desinv-202/wiki/3.0-Weekly-Submissions#weekly-progress-report) in.  
 
 --- 
 
