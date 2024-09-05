@@ -4,7 +4,7 @@ https://github.com/Berkeley-MDes/github-starter-course
 
 ## Github: Student repository locations
 
-Locate your personal repository [here](https://classroom.github.com/a/bpq-ykR3)
+Generate your personal repository [via this link](https://classroom.github.com/a/bpq-ykR3)
 
 ---
 
