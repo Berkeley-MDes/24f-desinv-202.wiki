@@ -34,7 +34,7 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 
 [Rhino: Designing for Consumer Electronics](https://www.linkedin.com/learning/rhino-designing-for-consumer-electronics/welcome?u=42798068)
 
-## Rhino and Architecture (LinkedIn Learning)
+## Rhino and architecture (LinkedIn Learning)
 
 [Kyle Steinfeld's Rhino Tutorials](https://bcourses.berkeley.edu/courses/1494911) (architecture focused)
 
@@ -42,7 +42,7 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 
 [Architectural Site & Envelope in Rhino](https://www.linkedin.com/learning/architectural-site-envelope-in-rhino/welcome?u=42798068)
 
-## Rhino and Furniture (LinkedIn Learning)
+## Rhino and furniture (LinkedIn Learning)
 
 [Rhino: Furniture Design](https://www.linkedin.com/learning/rhino-furniture-design/welcome?u=42798068)
 
@@ -70,7 +70,7 @@ Below you will find a suite of tutorials that may be useful in either an introdu
 
 [Jump Start Grasshopper (Rajaa Issa)](https://vimeo.com/showcase/9410915)
 
-## Grasshopper: Architecture-focused
+## Grasshopper: architecture-focused
 
 [Individualized Production in Architecture (RWTH Aachen)](https://www.youtube.com/watch?v=F5-9AcM9DFE&list=PL-h1dAD1GdifZq-dqCcGmVYjHEkGNIPW_)
 
