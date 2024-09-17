@@ -36,7 +36,7 @@ _This page aims to outline best practices alongside things to avoid when recordi
 
 ---
 
-### Practices to avoid (Do _not_ do these)
+### Practices to avoid (do _not_ do these)
 
 - Avoid handling the microphone/audio recorder while recording
 - Avoid moving around while recording
