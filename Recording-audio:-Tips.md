@@ -77,8 +77,8 @@ _This page aims to outline best practices alongside things to avoid when recordi
 
   - [Google Recorder](https://play.google.com/store/apps/details?id=com.google.android.apps.recorder&hl=en-US)
   - [Easy Voice Recorder](https://play.google.com/store/apps/details?id=com.coffeebeanventures.easyvoicerecorder&hl=en-US&pli=1)
-  - Recforce
+  - [Recforge II](https://play.google.com/store/apps/details?id=dje073.android.modernrecforge&hl=en-US)
 
 #### Cross-platform applications for audio recording on a laptop
 
-  - Audacity
+  - [Audacity](https://www.audacityteam.org/)
