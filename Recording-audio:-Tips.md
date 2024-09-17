@@ -4,7 +4,7 @@ _This page aims to outline best practices alongside things to avoid when recordi
 
 ---
 
-### Best practices
+### Best practices (do these!)
 
 - Record in a quiet environment to avoid picking up extraneous background sounds
 - Point the microphone generally at the source of sound (use a cell phone stand if you have it handy)
@@ -36,7 +36,7 @@ _This page aims to outline best practices alongside things to avoid when recordi
 
 ---
 
-### Practices to avoid
+### Practices to avoid (Do _not_ do these)
 
 - Avoid handling the microphone/audio recorder while recording
 - Avoid moving around while recording
