@@ -78,3 +78,7 @@ _This page aims to outline best practices alongside things to avoid when recordi
   - Google Recorder
   - Easy Voice Recorder
   - Recforce
+
+#### Cross-platform applications for audio recording on a laptop
+
+  - Audacity
