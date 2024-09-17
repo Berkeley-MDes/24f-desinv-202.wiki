@@ -11,8 +11,6 @@ _This page aims to outline best practices alongside things to avoid when recordi
   - Place the microphone close to the source (your mouth)
   - Place the microphone "off-axis" (not directly into or pointed towards the path the breath takes) may help to alleviate (ex)plosive "pops"
 
----
-
 ### Noteworthy goals to strive for in your recordings
 
 #### Pay attention to recording levels
