@@ -63,20 +63,20 @@ _This page aims to outline best practices alongside things to avoid when recordi
 
 #### Suggested iPhone recording apps
 
-  - Apple Voice Memos
+  - Apple Voice Memos (built-in)
     - Automatically applies dynamic compression (confusing because you can save files as compressed or lossless, but this refers to data compression not audio)
     - Allows for quick audio notes
-  - Voice Record Pro
+  - [Voice Record Pro](https://apps.apple.com/us/app/voice-recorder-pro-equaliser/id1480803074?mt=12)
     - offers customization
-  - CocoonWeaver
+  - [CocoonWeaver](https://apps.apple.com/us/app/cocoonweaver-voice-your-self/id1464144628)
     - Allows for quick audio notes
-  - AudioNote 2
+  - [AudioNote 2](https://apps.apple.com/us/app/audionote-2-voice-recorder/id1136796093?mt=12)
     - An app for visual and auditory note-taking
 
 #### Suggested Android recording apps
 
-  - Google Recorder
-  - Easy Voice Recorder
+  - [Google Recorder](https://play.google.com/store/apps/details?id=com.google.android.apps.recorder&hl=en-US)
+  - [Easy Voice Recorder](https://play.google.com/store/apps/details?id=com.coffeebeanventures.easyvoicerecorder&hl=en-US&pli=1)
   - Recforce
 
 #### Cross-platform applications for audio recording on a laptop
