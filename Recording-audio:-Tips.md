@@ -1,4 +1,4 @@
-Recording audio with low‐end consumer equipment
+## Recording audio with low‐end consumer equipment
 
 _This page aims to outline best practices alongside things to avoid when recording audio with cheaper audio equipment such as a cell phone, laptop microphone, etc.  The list is not exhaustive nor a ticket to guaranteed success with devices that suffer from physical limitations, but rather a growing knowledgebase of tips and tricks to mitigate issues we've found in video submissions for projects._
 
