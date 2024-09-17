@@ -1,6 +1,8 @@
-## Recording audio with low‐end consumer equipment
+## Recording audio with consumer equipment
 
-_This page aims to outline best practices alongside things to avoid when recording audio with cheaper audio equipment such as a cell phone, laptop microphone, etc.  The list is not exhaustive nor a ticket to guaranteed success with devices that suffer from physical limitations, but rather a growing knowledgebase of tips and tricks to mitigate issues we've found in video submissions for projects._
+_This page aims to outline best practices alongside things to avoid when recording audio with cheaper audio equipment such as a cell phone, field recorder, USB microphone, laptop microphone, etc.  The list is not exhaustive nor does it guarantee success with devices that suffer from physical limitations, but is rather a living knowledgebase of tips and tricks to mitigate issues we've found in video submissions in past classes._
+
+Video link: [Quality Audio for Video](https://www.youtube.com/watch?v=SPwavF8-mE8&ab_channel=loopstick)
 
 ---
 
@@ -64,7 +66,8 @@ Breaths
 Suggested iPhone recording apps
 
   - Apple Voice Memos (built-in)
-    - Automatically applies dynamic compression (confusing because you can save files as compressed or lossless, but this refers to data compression not audio)
+    - Automatically applies dynamic audio compression (confusing because you can save files as compressed or lossless, but this refers to data compression not dynamic AUDIO compression)
+    - Auto-compression can be good in some cases and not good in others...
     - Allows for quick audio notes
   - [Voice Record Pro](https://apps.apple.com/us/app/voice-recorder-pro-equaliser/id1480803074?mt=12)
     - offers customization
@@ -79,6 +82,12 @@ Suggested Android recording apps
   - [Easy Voice Recorder](https://play.google.com/store/apps/details?id=com.coffeebeanventures.easyvoicerecorder&hl=en-US&pli=1)
   - [Recforge II](https://play.google.com/store/apps/details?id=dje073.android.modernrecforge&hl=en-US)
 
-Cross-platform applications for audio recording on a laptop
+Cross-platform applications for audio recording on a computer
 
-  - [Audacity](https://www.audacityteam.org/)
+  - [Audacity](https://www.audacityteam.org/) <- free!!
+  - [Adobe Audition](https://www.adobe.com/products/audition.html) <- free for Berkeley students!
+
+
+
+
+
