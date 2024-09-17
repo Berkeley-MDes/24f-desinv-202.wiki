@@ -11,9 +11,9 @@ _This page aims to outline best practices alongside things to avoid when recordi
   - Place the microphone close to the source (your mouth)
   - Place the microphone "off-axis" (not directly into or pointed towards the path the breath takes) may help to alleviate (ex)plosive "pops"
 
-### Noteworthy goals to strive for in your recordings
+### Goals to strive for in your recordings
 
-#### Pay attention to recording levels
+Pay attention to recording levels
 
 - If the sound is distorted upon recording or playback:
   - Move farther away from the microphone, or
@@ -23,7 +23,7 @@ _This page aims to outline best practices alongside things to avoid when recordi
   - Move closer to the microphone, or
   - Turn the recording volume up (be aware that just turning the volume up will also increase the background noise and may not sound great)
 
-#### Speak intelligibly
+Speaking intelligibly
 
 - Speak slowly enough to be able to enunciate each word clearly
 
@@ -43,17 +43,17 @@ _This page aims to outline best practices alongside things to avoid when recordi
   - this can cause fluctuating volume levels
   - objects on your body might create extraneous noise
 
-### Other Considerations
+### Noise Considerations
 
-#### If you find yourself in an overly reverberant environment
+If you find yourself in an overly reverberant environment
   - go somewhere else, or
   - put a blanket over your head (including the microphone) to reduce the reverberance 
 
-#### Mouth Noise
+Mouth Noise
   - If you are picking up lots of mouth sounds, try taking a sip of water or a bite of a green apple to reduce mucus
   - Pro Tip:  The acid in a green apple stimulates the production of alkaline saliva, which can hydrate the mouth, remove mucus, and prevent sticky sounds
 
-#### Breaths 
+Breaths 
   - Be aware of your breathing
   - give yourself space between phrases to edit out the breaths (this is _extra_ **super** PRO)
 
@@ -61,7 +61,7 @@ _This page aims to outline best practices alongside things to avoid when recordi
 
 ### Noteworthy applications for usage
 
-#### Suggested iPhone recording apps
+Suggested iPhone recording apps
 
   - Apple Voice Memos (built-in)
     - Automatically applies dynamic compression (confusing because you can save files as compressed or lossless, but this refers to data compression not audio)
@@ -73,12 +73,12 @@ _This page aims to outline best practices alongside things to avoid when recordi
   - [AudioNote 2](https://apps.apple.com/us/app/audionote-2-voice-recorder/id1136796093?mt=12)
     - An app for visual and auditory note-taking
 
-#### Suggested Android recording apps
+Suggested Android recording apps
 
   - [Google Recorder](https://play.google.com/store/apps/details?id=com.google.android.apps.recorder&hl=en-US)
   - [Easy Voice Recorder](https://play.google.com/store/apps/details?id=com.coffeebeanventures.easyvoicerecorder&hl=en-US&pli=1)
   - [Recforge II](https://play.google.com/store/apps/details?id=dje073.android.modernrecforge&hl=en-US)
 
-#### Cross-platform applications for audio recording on a laptop
+Cross-platform applications for audio recording on a laptop
 
   - [Audacity](https://www.audacityteam.org/)
