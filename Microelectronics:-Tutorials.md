@@ -52,10 +52,9 @@
 
 **tone.js**
 
-- tone.js working demos in the browser [link](https://tone-demos.glitch.me/)
-- main page [link](https://tonejs.github.io/)
-- demos [link](https://tonejs.github.io/demos)
-- examples [link](https://tonejs.github.io/examples/)
+- tone.js main page [link](https://tonejs.github.io/)
+- tone.js demos [link](https://tonejs.github.io/demos)
+- tone.js examples [link](https://tonejs.github.io/examples/)
 - basic synth [link](https://github.com/Tonejs/Tone.js/wiki/BasicSynth)
 - tone.js wiki [link](https://github.com/Tonejs/Tone.js/wiki)
 - docs [link](https://tonejs.github.io/docs/14.7.77/index.html)
