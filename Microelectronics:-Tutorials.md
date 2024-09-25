@@ -193,6 +193,7 @@
 
 **Particle.io**
 
+- particle.io modes of status LED [link](https://docs.particle.io/troubleshooting/led/)
 - particle.io serial log handlers [link](https://docs.particle.io/reference/device-os/api/logging/log-handlers/#community-log-handlers)
 - particle.io softserial [link](https://docs.particle.io/reference/device-os/libraries/p/ParticleSoftSerial/)
 - finding your device id [link](https://docs.particle.io/troubleshooting/guides/device-management/finding-your-device-id/)
