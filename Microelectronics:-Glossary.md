@@ -2,7 +2,7 @@
 
 <img src="https://core-electronics.com.au/media/catalog/product/cache/d5cf359726a1656c2b36f3682d3bbc67/p/a/particle-photon-2.jpg"  width="200" />
 
-This Particle Photon 2 will be your primary [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. Click here to learn more from [the Photon 2 datasheet.](https://docs.particle.io/reference/datasheets/wi-fi/photon-2-datasheet/)
+This Particle Photon 2 will be your primary [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. Click [here](https://docs.particle.io/reference/datasheets/wi-fi/photon-2-datasheet/) to learn more from the Photon 2 datasheet.
 
 ---
 
