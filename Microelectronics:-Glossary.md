@@ -21,7 +21,6 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
 
 * Press a button to make your project do stuff!
 * Normally Open 
-* Cool caps included to press with various flavors
 * Color code specific functions of your circuit
 
 ### [Trim Potentiometer](https://www.adafruit.com/product/356)
