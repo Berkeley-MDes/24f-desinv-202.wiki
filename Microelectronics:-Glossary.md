@@ -4,6 +4,8 @@
 
 This Particle Photon 2 will be your primary [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. Click here to learn more from [the Photon 2 datasheet.](https://docs.particle.io/reference/datasheets/wi-fi/photon-2-datasheet/)
 
+---
+
 ## Input Components & Sensors
 
 ### [Photo Resistor - Cadmium Sulfide Cell](https://www.adafruit.com/product/161)
@@ -12,7 +14,6 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
 
 * Photo Cell CdS Photoresistor
 * CdS cells are little light sensors. As the squiggly face is exposed to more light, the resistance goes down. When it's light, the resistance is about ~1KΩ, when dark it goes up to ~10KΩ.
-
 
 ### [Switches with Caps](https://www.amazon.com/Cylewet-6%C3%976%C3%978mm-Momentary-Tactile-Breadboard/dp/B07QH9WV12)
 
@@ -95,6 +96,8 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
 * ranging accuracy can reach up to 3mm
 * 4 pins: HC-SR04: VCC (Power), Trig (Trigger), Echo (Receive), and GND (Ground)
 
+---
+
 ## Output Components
 
 ### [Monochrome 1.3" 128x64 OLED Graphic Display - STEMMA QT / Qwiic](https://www.adafruit.com/product/938)
@@ -128,7 +131,7 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
 * Make your circuit pop with blinky, glowy illumination!
 * Relay status of an ecosystem
 
-***
+---
 
 ## Supplementary Boards
 
@@ -141,7 +144,7 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
 * Stemma/QT compatible
 * 3.3v or 5v
 
-***
+---
 
 ## Supplementary Components
 
@@ -152,6 +155,8 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
 * Use metal film resistors (blue) in conjunction with RGB LEDs
 * [Resistors](https://en.wikipedia.org/wiki/Resistor) are generally useful in circuits and are one of the foundational building blocks of electronics
 * Use [this color code calculator](https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-resistor-color-code) if you find a resistor on the floor and want to know its resistance!
+
+---
 
 ## Accessories, Wiring & Cables
 
@@ -174,7 +179,6 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
 
 * Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a USB-C port. 
 
-
 ### [JST 4-pin Short Cable](https://www.adafruit.com/product/4399)
 
 <img src="https://cdn-shop.adafruit.com/970x728/4399-00.jpg" width="200" />
@@ -185,6 +189,8 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
   - Red for V+ - For Qwiic boards, 3.3V. For STEMMA QT, 3 to 5V.
   - Blue for SDA
   - Yellow for SCL
+
+---
 
 ## Power (Battery, Charging, Management)
 
@@ -204,7 +210,6 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
 * The charger chip is smart, and will reduce the current draw if the input voltage starts to dip under 4.5V, making it a perfect solar charger
 * USB Type C port for modern computers and chargers
 
-
 ### [JST 2-pin Extension Switch Cable](https://www.adafruit.com/product/3064)
 
 <img src="https://cdn-shop.adafruit.com/970x728/3064-02.jpg" width="200" />
@@ -212,27 +217,10 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
 * turn your LiPo Battery on and off!
 * very nice switch action!
 
-
-
-
-
-strip of 3 jumper leads
-rgb led
-standard leds red
-standard leds green
-standard leds blue
-standard leds yellow
-standard leds white
-
-
-
-
 <!--
 
 ***
 # Misc. Add-Ons
-
-
 
 ### [Qwiic/Stemma Easy Connect Shield](https://www.adafruit.com/product/4515)
 <img src="https://cdn-shop.adafruit.com/970x728/4515-06.jpg" width="200" />
@@ -246,7 +234,6 @@ standard leds white
 
 * breakout boards to use with the SparkFun Qwiic Shield/Featherwing below
 
-
 ### [Stemma QT Cables](https://www.adafruit.com/product/4399)
 
 <img src="https://cdn-shop.adafruit.com/970x728/4399-00.jpg" width="200" />
@@ -258,7 +245,6 @@ standard leds white
 ### [Adafruit APDS9960 Proximity, Light, RGB, and Gesture Sensor - STEMMA QT / Qwiic](https://www.adafruit.com/product/3595)
 
 <img src="https://cdn-shop.adafruit.com/970x728/3595-06.jpg" width="200" />
-
 
 ### [Adafruit DRV2605L Haptic Motor Controller - STEMMA QT / Qwiic](https://www.adafruit.com/product/2305)
 <img src="https://cdn-shop.adafruit.com/145x109/2305-07.jpg" width="200" />
@@ -280,12 +266,10 @@ standard leds white
 * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to use them. 
 * The Adalogger FeatherWing adds both a battery-backed Real Time Clock and micro SD card storage to any Feather main board.
 
-
 ### [SD Card - Amazon SanDisk 32GB](https://www.amazon.com/SanDisk-Ultra-microSDXC-Memory-Adapter/dp/B073JWXGNT)
 * µSD card
 
 <img src="https://m.media-amazon.com/images/I/61wtfkbzUIL.__AC_SY300_SX300_QL70_FMwebp_.jpg" width="100" />
-
 
 ### [FeatherWing Doubler](https://www.adafruit.com/product/2890)
 <img src="https://cdn-shop.adafruit.com/970x728/2890-09.jpg" width="200" />
