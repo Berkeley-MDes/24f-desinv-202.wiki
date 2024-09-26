@@ -169,6 +169,14 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
 * Easily removable and do not require you to solder, so very useful in prototyping
 * Get from point A to B with style and finesse 
 
+### [Stemma/QT ThingPlus Shield](https://www.adafruit.com/product/4515)
+
+<img src="https://cdn-shop.adafruit.com/970x728/4515-06.jpg" width="200" />
+
+* Connect your Stemma/QT devices to a Photon2 with this thing!
+* Easily experiment with a number of modules in the kit without soldering
+* Stemma/QT connector allows for quick connecting/disconnecting of sensor and output modules
+
 ### [USB cable](https://www.amazon.com/Pofesun-Charging-Compatible-Controller-Camera-Black/dp/B0BR3RXS7S/ref=sr_1_19?crid=EKQ7U09VCYWS&keywords=usb-c%2Bto%2Bmicro-usb&qid=1690842339&sprefix=%2Caps%2C128&sr=8-19&th=1) 
 
 <img src="https://m.media-amazon.com/images/I/71mNIGAiSRL._AC_SX679_.jpg" width="200" />
