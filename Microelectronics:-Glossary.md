@@ -72,7 +72,7 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
 * RGB color
 * Rudimentary Gesture recognition
 * Stemma/QT compatible
-* 3.3 or 5 Volts
+* 3.3v or 5v
 
 <img src="https://cdn-shop.adafruit.com/970x728/3595-06.jpg" width="200" />
 
