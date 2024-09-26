@@ -115,6 +115,15 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
 * Rated voltage is 2.5 to 3.8V
 * Use with haptic motor driver board (below)
 
+### [Haptic Motor Controller board](https://www.adafruit.com/product/2305)
+
+<img src="https://cdn-shop.adafruit.com/970x728/2305-09.jpg" width="200" />
+
+* Controls haptic motor via I2C protocol
+* Allows various effects to be strung together in sequence 
+* Stemma/QT compatible
+* 3.3v or 5v
+
 ### [Standard LEDs (5 colors)](https://www.amazon.com/DiCUNO-450pcs-Colors-Emitting-Assorted/dp/B073QMYKDM)
 
 <img src="https://m.media-amazon.com/images/I/61PZeOHx63L._AC_SL1500_.jpg" width="200" />
@@ -130,19 +139,6 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
 * Tri-color LED for output relay
 * Make your circuit pop with blinky, glowy illumination!
 * Relay status of an ecosystem
-
----
-
-## Supplementary Boards
-
-### [Haptic Motor Controller board](https://www.adafruit.com/product/2305)
-
-<img src="https://cdn-shop.adafruit.com/970x728/2305-09.jpg" width="200" />
-
-* Controls haptic motor via I2C protocol
-* Allows various effects to be strung together in sequence 
-* Stemma/QT compatible
-* 3.3v or 5v
 
 ---
 
