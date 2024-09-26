@@ -1,4 +1,4 @@
-# [Photon 2 Microcontroller](https://store.particle.io/products/photon-2-edge-ml-kit)
+# [Photon 2 Microcontroller](https://store.particle.io/collections/all-products/products/photon-2)
 
 <img src="https://core-electronics.com.au/media/catalog/product/cache/d5cf359726a1656c2b36f3682d3bbc67/p/a/particle-photon-2.jpg"  width="200" />
 
