@@ -1,4 +1,4 @@
-## Particle Workbench:  Instructions on how to create/compile projects
+## Instructions on how to create/compile projects
 
 1. Make a new project in Particle Workbench
 	- click on the Particle Workbench extension on the left sidebar of VS code
