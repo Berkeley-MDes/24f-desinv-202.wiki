@@ -48,9 +48,12 @@
 1. You have installed something new in your shell environment, but you don't see the tools you've recently installed.  
   - It's possible that you haven't refreshed VS Code by opening up a new Terminal window (which initializes your shell session and includes all of your latest greatest).  
   - Solution: Open up a new terminal to gain access to your new tools.
-1. You type `particle serial mac` but you get an error indicating the CLI tools aren't installed.  Solution:  You might need to click on the Particle Workbench extension home page, and then click on [Launch CLI] for the first time, which sometimes prompts the workbench to install the command line Particle tools.  
-1. You haven't set your project up and you try to compile without selecting the correct targets.  See [above](https://github.com/Berkeley-MDes/24f-desinv-202/wiki/Particle-Workbench#set-the-project-up).
-1. Your compilation process is "taking a long time".  This can happen because it's the first time you've attempted to compile, and there is a LOT of stuff that VS Code needs to know about that first time!  Please be patient; the subsequent compilations should take less time.
+1. You type `particle serial mac` but you get an error indicating the CLI tools aren't installed.  
+  - Solution:  You might need to click on the Particle Workbench extension home page, and then click on [Launch CLI] for the first time, which sometimes prompts the workbench to install the command line Particle tools.  
+1. You haven't set your project up and you try to compile without selecting the correct targets.  
+  - Solution:  [Make sure that your project is set up correctly](https://github.com/Berkeley-MDes/24f-desinv-202/wiki/Particle-Workbench#set-the-project-up).
+1. Your compilation process is "taking a long time".  This can happen because it's the first time you've attempted to compile, and there is a LOT of stuff that VS Code needs to know about that first time!  
+  - Solution:  Please be patient; the subsequent compilations should take less time.
 
 ## Tips'n'Tricks
 
