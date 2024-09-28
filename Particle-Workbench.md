@@ -1,6 +1,5 @@
-## Instructions on how to create/compile projects
+## Create, edit, and flash a new project in Particle Workbench
 
-#### Make a new project in Particle Workbench
 - click on the Particle Workbench extension on the left sidebar of VS code
 - scroll down to the area labeled "Code" and click on "Create new project"
 - A window will open, prompting you to select a parent folder for the project 
