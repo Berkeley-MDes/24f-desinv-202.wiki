@@ -37,7 +37,8 @@
 - Connect your device via USB or to a wifi network 
 - Once connected, you can start to flash the device with firmware
 
-#### Edit your file and compile/flash
+#### Edit and compile/flash
+- Edit your file (this is the fun stuff!!)
 - Compilation can frequently be faster than flashing, so feel free to "check" your code for errors before flashing
 - If you are sure that your code is operative, go ahead and skip compilation and flash instead
 
