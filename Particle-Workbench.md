@@ -43,8 +43,11 @@
 - If you are sure that your code is operative, go ahead and skip compilation and flash instead
 
 ## Common Pitfalls
-1. You haven't cleaned your project (see above!), so you aren't able to compile and receive a strange error.  This can happen as a result of moving files around, sharing projects between computers, or because you've made significant changes to a project that the Particle Workbench hasn't tracked.
-1. You have installed something new in your shell environment, but you haven't refreshed VS Code by opening up a new Terminal window (which initializes your shell session and includes all of your latest greatest).  Solution: Open up a new terminal to gain access to the new shiny bits.
+1. You aren't able to compile and receive a strange error, even though everything seems like it's been set up correctly.  This can happen as a result of moving files around, sharing projects between computers, or because you've made significant changes to a project that the Particle Workbench hasn't tracked.
+  - Solution: Clean your project
+1. You have installed something new in your shell environment, but you don't see the tools you've recently installed.  
+  - It's possible that you haven't refreshed VS Code by opening up a new Terminal window (which initializes your shell session and includes all of your latest greatest).  
+  - Solution: Open up a new terminal to gain access to your new tools.
 1. You type `particle serial mac` but you get an error indicating the CLI tools aren't installed.  Solution:  You might need to click on the Particle Workbench extension home page, and then click on [Launch CLI] for the first time, which sometimes prompts the workbench to install the command line Particle tools.  
 1. You haven't set your project up and you try to compile without selecting the correct targets.  See [above](https://github.com/Berkeley-MDes/24f-desinv-202/wiki/Particle-Workbench#set-the-project-up).
 1. Your compilation process is "taking a long time".  This can happen because it's the first time you've attempted to compile, and there is a LOT of stuff that VS Code needs to know about that first time!  Please be patient; the subsequent compilations should take less time.
