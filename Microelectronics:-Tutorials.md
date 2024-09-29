@@ -198,7 +198,6 @@
 - finding your device id [link](https://docs.particle.io/troubleshooting/guides/device-management/finding-your-device-id/)
 - particle publish [link](https://docs.particle.io/reference/device-os/api/cloud-functions/particle-publish/)
 - particle subscribe [link](https://docs.particle.io/reference/device-os/api/cloud-functions/particle-subscribe/)
-- drv2605 photon lib [link](https://docs.particle.io/reference/device-os/libraries/a/adafruit-drv2605-photon/)
 - teams: adding team members [link](https://docs.particle.io/getting-started/console/console/#adding-team-members)
 - webhooks: overview [link](https://docs.particle.io/reference/cloud-apis/webhooks/)
 - webhooks: integration area [link](https://docs.particle.io/integrations/webhooks/)
@@ -206,6 +205,5 @@
 - webhooks: tutorial [link](https://github.com/rickkas7/particle-webhooks)
 - i/o tone() function [link](https://docs.particle.io/reference/device-os/api/input-output-advanced/tone/)
 - library for speakers [link](https://docs.particle.io/reference/device-os/libraries/s/speaker/)
-- firebase tutorial [link](https://github.com/rickkas7/firebase_tutorial)
 - "you're muted" demo [link](https://docs.particle.io/getting-started/machine-learning/youre-muted/) 
 
