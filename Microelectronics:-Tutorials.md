@@ -192,6 +192,7 @@
 
 **Particle.io**
 
+- particle.io deviceOS data types [link](https://docs.particle.io/reference/device-os/api/language-syntax/data-types/)
 - particle.io modes of status LED [link](https://docs.particle.io/troubleshooting/led/)
 - particle.io serial log handlers [link](https://docs.particle.io/reference/device-os/api/logging/log-handlers/#community-log-handlers)
 - particle.io softserial [link](https://docs.particle.io/reference/device-os/libraries/p/ParticleSoftSerial/)
