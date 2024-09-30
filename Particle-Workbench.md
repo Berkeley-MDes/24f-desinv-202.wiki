@@ -33,6 +33,8 @@
 - Finally, click the [<select device>] button and VS Code will prompt you to enter the name int he Command Palette.  Your device name is the name you gave your device when you registered the photon2 in the Particle.io Console
 - You are now ready to compile code using the Particle Workbench!  Note that after cleaning in a new project context, you should be able to continue to compile repeatedly without cleaning, and that compilation will take far less time.
 
+***Note:*** You can also bring up the command palette with () and type `Particle: Configure Project for Device`, which uses the currently connected device's name, and automatically selects the OS and platform based on what is on the device.
+
 #### Connect your device
 - Connect your device via USB or to a wifi network 
 - Once connected, you can start to flash the device with firmware
