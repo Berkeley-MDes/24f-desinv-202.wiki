@@ -1,8 +1,8 @@
 ### Introductory [Particle.io](https://www.particle.io/) Tutorials
 
-- Photon2: [getting on the UC Campus IoT Network](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/_iot_network_tutorial/README.md)
+- Photon2: [getting on the UC Campus IoT Network](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/installation_compilation/_iot_network_tutorial/README.md)
 
-- [Introductory Particle Workbench Tutorial](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/_pw_tutorial/README.md) using the Photon 2 & VS Code
+- Photon2: [Setting up your build environment](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/installation_compilation/_pw_tutorial/README.md)
 
 ---
 
