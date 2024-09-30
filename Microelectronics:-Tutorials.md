@@ -1,6 +1,6 @@
 ### Introductory [Particle.io](https://www.particle.io/) Tutorials
 
-- Photon2: [Unboxing, Setup, & First Project](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/installation_compilation/_pw_tutorial/README.md)
+- Photon2: [Unboxing, Setup, & First Project](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/installation_compilation/p2_pw_tutorial/README.md)
 
 ---
 
