@@ -1,5 +1,7 @@
 ## Open an existing project in VS Code
 
+_Use this option if you are opening a demo distributed to the student body for our class._
+
 1. Open up Visual Studio Code
 1. Select `File -> Open Folder`
 1. navigate to the folder in question, and “go inside of it” by double-clicking
@@ -7,6 +9,8 @@
 1. In the explorer view, click on the `.cpp` file to expose the particle workbench, so that you can compile and flash
 
 ## Create, edit, and flash a new project in Particle Workbench
+
+_Use this option if you are creating a new project from scratch!_
 
 - click on the Particle Workbench extension on the left sidebar of VS code
 - scroll down to the area labeled "Code" and click on "Create new project"
