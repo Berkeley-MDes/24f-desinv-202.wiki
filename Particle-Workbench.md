@@ -1,3 +1,11 @@
+## Open an existing project in VS Code
+
+1. Open up Visual Studio Code
+1. Select `File -> Open Folder`
+1. navigate to the folder in question, and “go inside of it” by double-clicking
+1. click “open”
+1. In the explorer view, click on the `.cpp` file to expose the particle workbench, so that you can compile and flash
+
 ## Create, edit, and flash a new project in Particle Workbench
 
 - click on the Particle Workbench extension on the left sidebar of VS code
@@ -9,20 +17,20 @@
 - VS Code will prompt you to verify that you want to do this; click or select 'ok' and hit 'Enter'
 - The project has now been created
 
-#### Navigate to source code
+**Navigate to source code**
 - In the explorer view on the left, open up the 'src' directory
 - click on the file with your project name, as in <myprojectname>.cpp
 - This will expose the file you are going to use for the project
 - You can start to edit the file from the boiler plate code provided, or paste in your own
 - To paste in your own, select all (command-a or control-a) and hit backspace or delete, then paste from your clipboard
 
-#### Clean your workspace
+**Clean your workspace**
 - Sometimes, after many compilations in VS Code (or after moving your files), you need to clean the directory area you're working in
 - To do this, you can click on the notifications button in the bottom-right area of the screen (Bell icon) and located the notification with a message like "Your local abuild appears to be dirty.  Clean?"
 - Click the [clean] button
 - Cleaning can take some time, so please be patient
 
-#### Set the project up
+**Set the project up**
 - At the bottom of VS Code's window, you will see a status bar
 - If you have installed Particle Workbench, this will include tabs for the following
 - Active Particle [Platform]
@@ -35,11 +43,11 @@
 
 ***Note:*** You can also bring up the command palette with `⇧⌃P (Windows, Linux) | ⇧⌘P (macOS)` and type `Particle: Configure Project for Device`, which uses the currently connected device's name, and automatically selects the OS and platform based on what is on the device.
 
-#### Connect your device
+**Connect your device**
 - Connect your device via USB or to a wifi network 
 - Once connected, you can start to flash the device with firmware
 
-#### Edit and compile/flash
+**Edit and compile/flash**
 - Edit your file (this is the fun stuff!!)
 - Compilation can frequently be faster than flashing, so feel free to "check" your code for errors before flashing
 - If you are sure that your code is operative, go ahead and skip compilation and flash instead
