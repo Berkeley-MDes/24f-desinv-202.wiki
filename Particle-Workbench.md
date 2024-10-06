@@ -41,7 +41,7 @@ _Use this option if you are creating a new project from scratch!_
 - Active [deviceOS Version]
 - Your Target [Device] ID/Name
 - bring up the command palette with `⇧⌃P (Windows, Linux) | ⇧⌘P (macOS)` 
-- type `Particle: Configure Project for Device`, which uses the currently connected device's name, and automatically 
+- type `Particle: Configure Project for Device`, and hit `enter`
 - select the OS (5.8.0 as of 9/27/24) and platform `Photon 2 / P2` 
 - regarding the device name/id:  you can hit enter to leave this empty
 - You are now ready to compile code using the Particle Workbench!  Note that after cleaning in a new project context, you should be able to continue to compile repeatedly without cleaning, and that compilation will take far less time.
