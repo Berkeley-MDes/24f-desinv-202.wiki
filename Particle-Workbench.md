@@ -40,12 +40,11 @@ _Use this option if you are creating a new project from scratch!_
 - Active Particle [Platform]
 - Active [deviceOS Version]
 - Your Target [Device] ID/Name
-- First, click the [deviceOS Version] button and select the correct version (5.8.0 as of 9/27/24)
-- Next, click the [Platform] button and select [Photon 2 / P2]
-- Finally, click the [<select device>] button and VS Code will prompt you to enter the name int he Command Palette.  Your device name is the name you gave your device when you registered the photon2 in the Particle.io Console
+- bring up the command palette with `⇧⌃P (Windows, Linux) | ⇧⌘P (macOS)` 
+- type `Particle: Configure Project for Device`, which uses the currently connected device's name, and automatically 
+- select the OS (5.8.0 as of 9/27/24) and platform `Photon 2 / P2` 
+- regarding the device name/id:  you can hit enter to leave this empty
 - You are now ready to compile code using the Particle Workbench!  Note that after cleaning in a new project context, you should be able to continue to compile repeatedly without cleaning, and that compilation will take far less time.
-
-***Note:*** You can also bring up the command palette with `⇧⌃P (Windows, Linux) | ⇧⌘P (macOS)` and type `Particle: Configure Project for Device`, which uses the currently connected device's name, and automatically selects the OS and platform based on what is on the device.
 
 **Connect your device**
 - Connect your device via USB or to a wifi network 
