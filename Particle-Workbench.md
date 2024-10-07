@@ -8,7 +8,7 @@ _Use this option if you are opening a demo distributed to the student body for o
 1. click “open”
 1. In the explorer view, click on the `.cpp` file to expose the particle workbench, so that you can compile and flash
 
-## Create, edit, and flash a new project in Particle Workbench
+## Create & edit a project file in Particle Workbench
 
 _Use this option if you are creating a new project from scratch!_
 
