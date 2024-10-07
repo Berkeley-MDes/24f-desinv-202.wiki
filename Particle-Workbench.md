@@ -75,4 +75,4 @@ _Use this option if you are creating a new project from scratch!_
 
 1. In the beginning, you may find it easier to set up a single project to use for a while and just copying in the text of your files so that you have them elsewhere.  Once you start compiling more frequently across many projects you'll be generating larger files on disk, so portability decreases.  It's also easy to forget to set up your project when you're in a hurry and just need a quick answer about a problem.  That said, as long as you're removing your build folders, projects stay pretty small.
 
-2. See [this page](https://docs.particle.io/troubleshooting/led/) for a troubleshooting guide regarding the main status LED
+1. See [this page](https://docs.particle.io/troubleshooting/led/) for a troubleshooting guide regarding the main status LED
