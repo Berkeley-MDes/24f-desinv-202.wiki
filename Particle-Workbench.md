@@ -34,7 +34,8 @@ _Use this option if you are creating a new project from scratch!_
 - Click the [clean] button
 - Cleaning can take some time, so please be patient
 
-**Set the project up**
+## Setting a project up
+
 - At the bottom of VS Code's window, you will see a status bar
 - If you have installed Particle Workbench, this will include tabs for the following
 - Active Particle [Platform]
@@ -45,6 +46,8 @@ _Use this option if you are creating a new project from scratch!_
 - select the OS (5.8.0 as of 9/27/24) and platform `Photon 2 / P2` 
 - regarding the device name/id:  you can hit enter to leave this empty
 - You are now ready to compile code using the Particle Workbench!  Note that after cleaning in a new project context, you should be able to continue to compile repeatedly without cleaning, and that compilation will take far less time.
+
+## Compilation/flashing
 
 **Connect your device**
 - Connect your device via USB or to a wifi network 
