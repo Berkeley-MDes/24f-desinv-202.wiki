@@ -38,7 +38,7 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
 * Detects pressure 
 * Is not particularly accurate so requires calibration in code, and is variable from component to component
 * Do **not** solder directly to leads
-* Do **not** use a scale
+* Do **not** use as a scale
 
 ### [Loudness Sensor](https://www.amazon.com/DAOKI-Sensitivity-Microphone-Detection-Arduino/dp/B00XT0PH10)
 
