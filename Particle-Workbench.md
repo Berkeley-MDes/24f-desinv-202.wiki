@@ -58,7 +58,7 @@ _Use this option if you are creating a new project from scratch!_
 - Compilation can frequently be faster than flashing, so feel free to "check" your code for errors before flashing
 - If you are sure that your code is operative, go ahead and skip compilation and flash instead
 
-## Common Pitfalls
+## Common Issues
 - You aren't able to compile and receive a strange error, even though everything seems like it's been set up correctly.  This can happen as a result of moving files around, sharing projects between computers, or because you've made significant changes to a project that the Particle Workbench hasn't tracked.
   - Solution: [Clean your project](https://github.com/Berkeley-MDes/24f-desinv-202/wiki/Particle-Workbench#create--edit-a-project-file-in-particle-workbench)
 - You have installed something new in your shell environment, but you don't see the tools you've recently installed.  
@@ -71,9 +71,7 @@ _Use this option if you are creating a new project from scratch!_
   - Solution:  [Make sure that your project is set up correctly](https://github.com/Berkeley-MDes/24f-desinv-202/wiki/Particle-Workbench#setting-a-project-up).
 - Your compilation process is "taking a long time".  This can happen because it's the first time you've attempted to compile, and there is a LOT of stuff that VS Code needs to know about that first time!  
   - Solution:  Please be patient; the subsequent compilations should take less time.
-
-## Tips'n'Tricks
-
-1. In the beginning, you may find it easier to set up a single project to use for a while and just copying in the text of your files so that you have them elsewhere.  Once you start compiling more frequently across many projects you'll be generating larger files on disk, so portability decreases.  It's also easy to forget to set up your project when you're in a hurry and just need a quick answer about a problem.  That said, as long as you're removing your build folders, projects stay pretty small.
-
-1. See [this page](https://docs.particle.io/troubleshooting/led/) for a troubleshooting guide regarding the main status LED
+- You are having issues moving between many projects and would like a way to consolidate the workflow as you are learning.
+  - Solution:  In the beginning, you may find it easier to set up a single project to use for a while and just copying in the text of your files so that you have them elsewhere.  Once you start compiling more frequently across many projects you'll be generating larger files on disk, so portability decreases.  It's also easy to forget to set up your project when you're in a hurry and just need a quick answer about a problem.  That said, as long as you're removing your build folders, projects stay pretty small.
+- Your Photon2 is blinking and/or communicating strange status modes via colors or blinking patterns.
+  - Solution:  See [this page](https://docs.particle.io/troubleshooting/led/) for a troubleshooting guide regarding the main status LED
