@@ -94,7 +94,6 @@ _Use this option if you are creating a new project from scratch!_
 - `particle usb cloud-status`
 - `particle compile`
 - `particle cloud flash`
-
-particle flash <id> <dir> 
-particle flash --local
+- `particle flash <id> <dir>`
+- `particle flash --local`
 
