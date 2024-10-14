@@ -26,6 +26,8 @@
 
 ---
 
+### Other TDF tech kit configuration demos
+
 #### [Button -> LED pulse rate](https://github.com/Berkeley-MDes/tdf-fa23-equilet/tree/main/project_demonstrables/particle_workbench/button_led_pulse#readme)
   - **Description:** Press a button to change the blinking period of an LED.  
   - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.1/button_led_pulse.zip)
