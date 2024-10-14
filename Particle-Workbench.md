@@ -75,3 +75,26 @@ _Use this option if you are creating a new project from scratch!_
   - Solution:  In the beginning, you may find it easier to set up a single project to use for a while and just copying in the text of your files so that you have them elsewhere.  Once you start compiling more frequently across many projects you'll be generating larger files on disk, so portability decreases.  It's also easy to forget to set up your project when you're in a hurry and just need a quick answer about a problem.  That said, as long as you're removing your build folders, projects stay pretty small.
 - Your Photon2 is blinking and/or communicating strange status modes via colors or blinking patterns.
   - Solution:  See [this page](https://docs.particle.io/troubleshooting/led/) for a troubleshooting guide regarding the main status LED
+
+## Useful Particle CLI commands
+
+- `particle wifi list`
+- `particle serial wifi`
+- `particle serial list`
+- `particle serial mac`
+- `particle identify`
+- `particle whoami`
+- `particle token list`
+- `particle update`
+- `particle update-cli`
+- `particle usb start-listening`
+- `particle usb stop-listening`
+- `particle usb dfu`
+- `particle usb reset`
+- `particle usb cloud-status`
+- `particle compile`
+- `particle cloud flash`
+
+particle flash <id> <dir> 
+particle flash --local
+
