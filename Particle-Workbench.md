@@ -56,7 +56,7 @@ _Use this option if you are creating a new project from scratch!_
 **Edit and compile/flash**
 - Edit your file (this is the fun stuff!!)
 - Compilation can frequently be faster than flashing, so feel free to "check" your code for errors before flashing
-- If you are sure that your code is operative, go ahead and skip compilation and flash instead
+- If you are sure that your code is operative, go ahead and skip compilation and flash instead.  See [this step-by-step tutorial](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/installation_compilation/p2_pw_tutorial/README.md) for more details.
 
 ## Common Issues
 - You aren't able to compile and receive a strange error, even though everything seems like it's been set up correctly.  This can happen as a result of moving files around, sharing projects between computers, or because you've made significant changes to a project that the Particle Workbench hasn't tracked.
