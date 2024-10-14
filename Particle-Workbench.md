@@ -76,7 +76,7 @@ _Use this option if you are creating a new project from scratch!_
 - Your Photon2 is blinking and/or communicating strange status modes via colors or blinking patterns.
   - Solution:  See [this page](https://docs.particle.io/troubleshooting/led/) for a troubleshooting guide regarding the main status LED
 
-## Useful Particle CLI commands
+## Useful CLI commands
 
 - `particle wifi list`
 - `particle serial wifi`
