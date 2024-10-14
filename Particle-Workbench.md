@@ -67,7 +67,7 @@ _Use this option if you are creating a new project from scratch!_
 - You type `particle serial mac` but you get an error indicating the CLI tools aren't installed.  
   - Solution:  You might need to click on the Particle Workbench extension home page, and then click on [Launch CLI] for the first time, which sometimes prompts the workbench to install the command line Particle tools.  
 - You haven't set your project up and you try to compile without selecting the correct targets.  
-  - Solution:  [Make sure that your project is set up correctly](https://github.com/Berkeley-MDes/24f-desinv-202/wiki/Particle-Workbench#set-the-project-up).
+  - Solution:  [Make sure that your project is set up correctly](https://github.com/Berkeley-MDes/24f-desinv-202/wiki/Particle-Workbench#setting-a-project-up).
 - Your compilation process is "taking a long time".  This can happen because it's the first time you've attempted to compile, and there is a LOT of stuff that VS Code needs to know about that first time!  
   - Solution:  Please be patient; the subsequent compilations should take less time.
 
