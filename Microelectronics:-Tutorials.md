@@ -1,10 +1,10 @@
-### Introductory [Particle.io](https://www.particle.io/) Tutorials
+## Introductory [Particle.io](https://www.particle.io/) Tutorials
 
 - Photon2: [Unboxing, Setup, & First Project](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/installation_compilation/p2_pw_tutorial/README.md)
 
 ---
 
-### Supplementary [Particle.io](https://www.particle.io/) Tutorials: Step-by-step w/ specific hardware configurations
+## Supplementary [Particle.io](https://www.particle.io/) Tutorials: Step-by-step w/ specific hardware configurations
 
 ### Stemma QT modules
 
