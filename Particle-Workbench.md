@@ -60,7 +60,7 @@ _Use this option if you are creating a new project from scratch!_
 
 ## Common Pitfalls
 - You aren't able to compile and receive a strange error, even though everything seems like it's been set up correctly.  This can happen as a result of moving files around, sharing projects between computers, or because you've made significant changes to a project that the Particle Workbench hasn't tracked.
-  - Solution: [Clean your project](https://github.com/Berkeley-MDes/24f-desinv-202/wiki/Particle-Workbench#clean-your-workspace)
+  - Solution: [Clean your project](https://github.com/Berkeley-MDes/24f-desinv-202/wiki/Particle-Workbench#create--edit-a-project-file-in-particle-workbench)
 - You have installed something new in your shell environment, but you don't see the tools you've recently installed.  
   - It's possible that you haven't refreshed VS Code by opening up a new Terminal window (which initializes your shell session and includes all of your latest greatest).  
   - Solution: Open up a new terminal to gain access to your new tools.
