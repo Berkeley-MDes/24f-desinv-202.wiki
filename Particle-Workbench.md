@@ -38,9 +38,9 @@ _Use this option if you are creating a new project from scratch!_
 
 - At the bottom of VS Code's window, you will see a status bar
 - If you have installed Particle Workbench, this will include tabs for the following
-- Active Particle [Platform]
-- Active [deviceOS Version]
-- Your Target [Device] ID/Name
+  - Active Particle [Platform]
+  - Active [deviceOS Version]
+  - Your Target [Device] ID/Name
 - bring up the command palette with `⇧⌃P (Windows, Linux) | ⇧⌘P (macOS)` 
 - type `Particle: Configure Project for Device`, and hit `enter`
 - select the OS (5.8.0 as of 9/27/24) and platform `Photon 2 / P2` 
