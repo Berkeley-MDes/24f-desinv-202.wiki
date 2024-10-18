@@ -20,6 +20,8 @@ AEIOUH | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-docu
 
 [Design Fiction](https://en.wikipedia.org/wiki/Design_fiction)
 
+[Diagram](https://en.wikipedia.org/wiki/Diagram#Specific_diagram_types)
+
 [Digital Prototyping](https://en.wikipedia.org/wiki/Digital_prototyping)
 
 [Electronic Component](https://en.wikipedia.org/wiki/Electronic_component)
