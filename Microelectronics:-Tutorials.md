@@ -132,15 +132,6 @@
 
 - music maker shield [link](https://learn.adafruit.com/adafruit-music-maker-featherwing/)
 
-**dotstar**
-
-- library installation [link](https://learn.adafruit.com/adafruit-dotstar-leds/arduino-library-installation)
-- particle lib [link](https://docs.particle.io/reference/device-os/libraries/d/dotstar/)
-- technobly particle dotstar [link](https://github.com/technobly/Particle-DotStar)
-- adafruit usage [link](https://learn.adafruit.com/adafruit-dotstar-featherwing-adafruit/usage)
-- adafruit gfx lib [link](https://learn.adafruit.com/adafruit-gfx-graphics-library/)
-- adafruit: new guide [link](https://blog.adafruit.com/2017/10/02/new-guide-adafruit-dotstar-featherwing-adafruitlearningsystem/)
-
 **servo**
 
 - arduino: servo motor basics [link](https://docs.arduino.cc/learn/electronics/servo-motors)
