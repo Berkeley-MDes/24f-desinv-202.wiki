@@ -12,15 +12,15 @@
   - **Description:** Acquire accel/gyro data from the MPU6050
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.3/accel_gyro.zip)
 
-#### [APDS9960 Color / Gesture / Proximity](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/stemma_qt/color_gesture_prox/README.md)
+#### [APDS9960 Color / Gesture / Proximity](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/stemma_qt/color_gesture_prox/README.md)
   - **Description:** Acquire color/gesture/proximity data from the APDS9960
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.3/color_gesture_prox.zip)
 
-#### [DRV2605L Haptic Motor Controller](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/stemma_qt/haptic_motor/README.md)
+#### [DRV2605L Haptic Motor Controller](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/stemma_qt/haptic_motor/README.md)
   - **Description:** Control a haptic motor to vibrate with specific user patterns
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.3/haptic_motor.zip)
 
-#### [BME688 Pressure / Humidity / Temperature / Gas](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/stemma_qt/press_hum_temp_gas/README.md)
+#### [BME688 Pressure / Humidity / Temperature / Gas](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/stemma_qt/press_hum_temp_gas/README.md)
   - **Description:** Acquire pressure/humidity/temperature/gas data from the BME688
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.3/press_hum_temp_gas.zip)
 
