@@ -82,22 +82,22 @@ _Use this option if you are creating a new project from scratch!_
 
 ## Useful CLI commands
 
-- `particle wifi list`
-- `particle serial wifi`
-- `particle serial list`
-- `particle serial mac`
-- `particle identify`
+- `particle wifi list` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-wifi-list)
+- `particle serial wifi` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-serial-wifi)
+- `particle serial list` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-serial-list)
+- `particle serial mac` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-serial-mac)
+- `particle identify` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-identify)
 - `particle whoami`
-- `particle token list`
-- `particle update`
+- `particle token list` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-token-list)
+- `particle update` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-update)
 - `particle update-cli`
-- `particle usb start-listening`
-- `particle usb stop-listening`
-- `particle usb dfu`
-- `particle usb reset`
+- `particle usb start-listening` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-usb-start-listening)
+- `particle usb stop-listening` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-usb-stop-listening)
+- `particle usb dfu` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-usb-dfu)
+- `particle usb reset` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-usb-reset)
 - `particle usb cloud-status`
-- `particle compile`
-- `particle cloud flash`
-- `particle flash <id> <dir>`
-- `particle flash --local`
+- `particle compile` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-compile)
+- `particle cloud flash` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#flashing-a-product-device)
+- `particle flash <id> <dir>` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-flash)
+- `particle flash --local` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#flashing-a-pre-compiled-binary-over-usb)
 
