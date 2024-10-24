@@ -8,7 +8,7 @@
 
 ### Stemma QT modules
 
-#### [MPU6050 Accelerometer / Gyroscope](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/stemma_qt/accel_gyro/README.md)
+#### [MPU6050 Accelerometer / Gyroscope](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/stemma_qt/accel_gyro/README.md)
   - **Description:** Acquire accel/gyro data from the MPU6050
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.3/accel_gyro.zip)
 
