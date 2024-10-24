@@ -29,10 +29,14 @@ _Use this option if you are creating a new project from scratch!_
 - To paste in your own, select all (command-a or control-a) and hit backspace or delete, then paste from your clipboard
 
 **Clean your workspace**
-- Sometimes, after many compilations in VS Code (or after moving your files), you need to clean the directory area you're working in
-- To do this, you can click on the notifications button in the bottom-right area of the screen (Bell icon) and located the notification with a message like "Your local abuild appears to be dirty.  Clean?"
-- Click the [clean] button
-- Cleaning can take some time, so please be patient
+- Sometimes, after many compilations in VS Code (or after moving your files), you need to clean the directory area you're working in.  There are two ways to do this:
+  - VS Code clean (make):
+    - Click on the notifications button in the bottom-right area of the screen (Bell icon) and located the notification with a message like "Your local abuild appears to be dirty.  Clean?"
+    - Click the [clean] button
+    - Cleaning can take some time, so please be patient
+  - Particle Workbench clean:
+    - type `command-shift-p` to expose the command palette 
+    - type `Particle: clean application & DeviceOS`, then hit `enter`
 
 ## Setting a project up
 
