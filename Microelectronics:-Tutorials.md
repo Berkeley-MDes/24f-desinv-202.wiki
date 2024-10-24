@@ -150,7 +150,7 @@
 - stepper motor + ultrasonic sensor [link](https://forum.arduino.cc/t/run-stepper-motor-and-ultrasonic-sensor-at-the-same-time/975473/24)
 - adafruit stepper dc motor overview [link](https://learn.adafruit.com/adafruit-stepper-dc-motor-featherwing)
 
-**dc motor **
+**dc motor**
 
 - using a transistor for higher current/voltage [link](https://docs.arduino.cc/learn/electronics/transistor-motor-control)]
 - servo motor vs. dc motor [link](https://robocraze.com/blogs/post/what-is-the-difference-between-servo-motor-vs-dc-motor)
