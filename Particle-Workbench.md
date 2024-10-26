@@ -100,4 +100,5 @@ _Use this option if you are creating a new project from scratch!_
 - `particle cloud flash` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#flashing-a-product-device)
 - `particle flash <id> <dir>` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-flash)
 - `particle flash --local` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#flashing-a-pre-compiled-binary-over-usb)
+- `particle login` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-login)
 
