@@ -87,15 +87,16 @@ _Use this option if you are creating a new project from scratch!_
 
 ## Useful CLI commands
 
+- `particle --help` print info regarding the commands collected here for reference
 - `particle wifi list` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-wifi-list)
 - `particle serial wifi` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-serial-wifi)
 - `particle serial list` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-serial-list)
 - `particle serial mac` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-serial-mac)
 - `particle identify` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-identify)
-- `particle whoami` Identify your login identity as it relates to the particle cloud.  If you are logged in, this will typically be the email associated with the account.
+- `particle whoami` Identify your login identity as it relates to the particle cloud in the command line interface.  If you are logged in, this will typically be the email associated with the account.
 - `particle token list` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-token-list)
 - `particle update` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-update)
-- `particle update-cli`
+- `particle update-cli` Update the Particle CLI to the latest version
 - `particle usb start-listening` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-usb-start-listening)
 - `particle usb stop-listening` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-usb-stop-listening)
 - `particle usb dfu` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-usb-dfu)
