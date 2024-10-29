@@ -79,6 +79,11 @@ _Use this option if you are creating a new project from scratch!_
   - Solution:  In the beginning, you may find it easier to set up a single project to use for a while and just copying in the text of your files so that you have them elsewhere.  Once you start compiling more frequently across many projects you'll be generating larger files on disk, so portability decreases.  It's also easy to forget to set up your project when you're in a hurry and just need a quick answer about a problem.  That said, as long as you're removing your build folders, projects stay pretty small.
 - Your Photon2 is blinking and/or communicating strange status modes via colors or blinking patterns.
   - Solution:  See [this page](https://docs.particle.io/troubleshooting/led/) for a troubleshooting guide regarding the main status LED
+- Your Photon2 used to belong to someone else and you need to claim it to your account, but receive an error message indicating that the _device cannot be imported_ and that it _belongs to someone outside of your organization_.  
+  - Solution:  You need to have the person who has transferred the photon2 to you do one or more of the following:
+    - unclaim the device in their Particle.io account
+    - remove the device from a product they manage in their account
+    - remove the device from a product that someone else managed, but who added their device to via an email invite in a team context (within the particle cloud)
 
 ## Useful CLI commands
 
