@@ -87,7 +87,7 @@ _Use this option if you are creating a new project from scratch!_
 
 ## Useful CLI commands
 
-- `particle --help` print info regarding the commands collected here for reference
+- `particle help` print info regarding the commands collected here for reference
 - `particle wifi list` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-wifi-list)
 - `particle serial wifi` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-serial-wifi)
 - `particle serial list` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-serial-list)
