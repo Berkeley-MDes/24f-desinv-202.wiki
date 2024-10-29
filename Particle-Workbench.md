@@ -92,7 +92,7 @@ _Use this option if you are creating a new project from scratch!_
 - `particle serial list` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-serial-list)
 - `particle serial mac` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-serial-mac)
 - `particle identify` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-identify)
-- `particle whoami`
+- `particle whoami` Identify your login identity as it relates to the particle cloud.  If you are logged in, this will typically be the email associated with the account.
 - `particle token list` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-token-list)
 - `particle update` [link](https://docs.particle.io/reference/developer-tools/cli/?q=particle+serial+wifi#particle-update)
 - `particle update-cli`
