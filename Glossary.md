@@ -22,6 +22,8 @@ AEIOUH | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-docu
 
 [Diagram](https://en.wikipedia.org/wiki/Diagram#Specific_diagram_types)
 
+[Diagrammatic Reasoning / Analysis](https://en.wikipedia.org/wiki/Diagrammatic_reasoning)
+
 [Digital Prototyping](https://en.wikipedia.org/wiki/Digital_prototyping)
 
 [Electronic Component](https://en.wikipedia.org/wiki/Electronic_component)
