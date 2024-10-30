@@ -1,4 +1,4 @@
-AEIOUH | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-document-experiences-enrique-von-rohr/) [2](https://openpracticelibrary.com/practice/aeiou-observation-framework/)
+AEIOU Framework | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-document-experiences-enrique-von-rohr/) [2](https://openpracticelibrary.com/practice/aeiou-observation-framework/)
 
 [Actuator](https://en.wikipedia.org/wiki/Actuator)
 
