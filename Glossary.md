@@ -24,9 +24,9 @@ AEIOU Framework | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-frame
 
 [Diagrammatic Reasoning / Analysis](https://en.wikipedia.org/wiki/Diagrammatic_reasoning)
 
-[Distributional-Relational Database](https://en.wikipedia.org/wiki/Distributional%E2%80%93relational_database)
-
 [Digital Prototyping](https://en.wikipedia.org/wiki/Digital_prototyping)
+
+[Distributional-Relational Database](https://en.wikipedia.org/wiki/Distributional%E2%80%93relational_database)
 
 [Electronic Component](https://en.wikipedia.org/wiki/Electronic_component)
 
