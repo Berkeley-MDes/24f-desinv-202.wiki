@@ -84,5 +84,5 @@ Rule-Based Design | [1](https://en.wikipedia.org/wiki/Rule-based_system) [2](htt
 
 [Whiteboarding](https://en.wikipedia.org/wiki/Whiteboarding)
 
-
+[Word Embedding](https://en.wikipedia.org/wiki/Word_embedding)
 
