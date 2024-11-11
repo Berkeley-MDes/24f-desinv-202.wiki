@@ -15,7 +15,7 @@
 ## Design Communication
 
 - [The UML User Guide](https://books.google.com/books/about/The_Unified_Modeling_Language_User_Guide.html?id=xfQ8JCbxDK8C)
-- [Mayfield Handbook: Guidelines on the presentation of Figures](https://web.mit.edu/21.guide/grf-gen.htm)
+- Mayfield Handbook: [Guidelines on the presentation of Figures](https://web.mit.edu/21.guide/grf-gen.htm)
 
 ---
 
