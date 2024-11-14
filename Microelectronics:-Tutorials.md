@@ -31,7 +31,7 @@
 #### Potentiometer -> OLED
   - README tutorial [link](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/publish_subscribe/README.md)
   - **Description:** Display the value of a potentiometer on an OLED screen via the I2C bus
-  - **Download** associated files [here]()
+  - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.3/potentiometer_to_oled.zip)
 
 ---
 
