@@ -64,7 +64,7 @@
 
 #### Publish/Subsribe introduction
   - README tutorial [link](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/publish_subscribe/README.md)
-  - **Description:** Get your clouds dirty with Particle.io's publish/subscribe model
+  - **Description:** Get your clouds dirty with Particle.io's cloud functions
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.4/publish_subscribe.zip)
 
 ---
