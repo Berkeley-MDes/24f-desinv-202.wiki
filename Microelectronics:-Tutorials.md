@@ -8,23 +8,28 @@
 
 ### Stemma QT modules
 
-#### [MPU6050 Accelerometer / Gyroscope](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/stemma_qt/accel_gyro/README.md)
+#### MPU6050 Accelerometer / Gyroscope
+  - README tutorial [link](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/stemma_qt/accel_gyro/README.md)
   - **Description:** Acquire accel/gyro data from the MPU6050
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.3/accel_gyro.zip)
 
-#### [APDS9960 Color / Gesture / Proximity](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/stemma_qt/color_gesture_prox/README.md)
+#### APDS9960 Color / Gesture / Proximity
+  - README tutorial [link](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/stemma_qt/color_gesture_prox/README.md)
   - **Description:** Acquire color/gesture/proximity data from the APDS9960
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.3/color_gesture_prox.zip)
 
-#### [DRV2605L Haptic Motor Controller](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/stemma_qt/haptic_motor/README.md)
+#### DRV2605L Haptic Motor Controller
+  - README tutorial [link](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/stemma_qt/haptic_motor/README.md)
   - **Description:** Control a haptic motor to vibrate with specific user patterns
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.3/haptic_motor.zip)
 
-#### [BME688 Pressure / Humidity / Temperature / Gas](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/stemma_qt/press_hum_temp_gas/README.md)
+#### BME688 Pressure / Humidity / Temperature / Gas
+  - README tutorial [link](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/stemma_qt/press_hum_temp_gas/README.md)
   - **Description:** Acquire pressure/humidity/temperature/gas data from the BME688
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.3/press_hum_temp_gas.zip)
 
-#### [Potentiometer -> OLED]()
+#### Potentiometer -> OLED
+  - README tutorial [link](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/publish_subscribe/README.md)
   - **Description:** Display the value of a potentiometer on an OLED screen via the I2C bus
   - **Download** associated files [here]()
 
@@ -32,23 +37,28 @@
 
 ### Other TDF tech kit configuration demos
 
-#### [Button -> LED pulse rate](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/button_led_pulse/README.md)
+#### Button -> LED pulse rate
+  - README tutorial [link](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/button_led_pulse/README.md)
   - **Description:** Press a button to change the blinking period of an LED.  
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.4/button_led_pulse.zip)
 
-#### [Accel -> Servo](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/accel_to_servo/README.md)
+#### Accel -> Servo
+  - README tutorial [link](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/accel_to_servo/README.md)
   - **Description:** Orient an accelerometer to change the position of a servo motor
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.4/accel_to_servo.zip)
 
-#### [FSR -> LED color](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/fsr_to_ledcolor/README.md)
+#### FSR -> LED color
+  - README tutorial [link](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/fsr_to_ledcolor/README.md)
   - **Description:** apply continuous pressure onto an FSR, yielding different color fading in an RGB LED
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.4/fsr_to_ledcolor.zip)
 
-#### [Button Send on Change](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/button_send_on_change/README.md)
+#### Button Send on Change
+  - README tutorial [link](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/button_send_on_change/README.md)
   - **Description:** Send a value to the Particle cloud only when a value changes within a `loop()`
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.4/button_send_on_change.zip)
 
-#### [Publish/Subsribe introduction](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/publish_subscribe/README.md)
+#### Publish/Subsribe introduction
+  - README tutorial [link](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/publish_subscribe/README.md)
   - **Description:** Get your clouds dirty with Particle.io's publish/subscribe model
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.4/publish_subscribe.zip)
 
