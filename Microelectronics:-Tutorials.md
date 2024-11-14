@@ -37,6 +37,11 @@
 
 ### Other TDF tech kit configuration demos
 
+#### DotStar FeatherWing LED Matrix
+  - README tutorial [link](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/dotstar_feathermatrix/README.md)
+  - **Description:** Explore the Adafruit GFX library with a 12x6 RGB LED Matrix
+  - **Download** associated files[here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.4/dotstar_feathermatrix.zip)
+
 #### Button -> LED pulse rate
   - README tutorial [link](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/button_led_pulse/README.md)
   - **Description:** Press a button to change the blinking period of an LED.  
