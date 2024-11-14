@@ -24,33 +24,34 @@
   - **Description:** Acquire pressure/humidity/temperature/gas data from the BME688
   - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.3/press_hum_temp_gas.zip)
 
+#### [Potentiometer -> OLED]()
+  - **Description:** Display the value of a potentiometer on an OLED screen via the I2C bus
+  - **Download** associated files [here]()
+
 ---
 
 ### Other TDF tech kit configuration demos
 
-#### [Button -> LED pulse rate](https://github.com/Berkeley-MDes/tdf-fa23-equilet/tree/main/project_demonstrables/particle_workbench/button_led_pulse#readme)
+#### [Button -> LED pulse rate](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/button_led_pulse/README.md)
   - **Description:** Press a button to change the blinking period of an LED.  
-  - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.1/button_led_pulse.zip)
+  - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.4/button_led_pulse.zip)
 
-#### [Accel -> Servo](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/accel_to_servo/README.md)
+#### [Accel -> Servo](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/accel_to_servo/README.md)
   - **Description:** Orient an accelerometer to change the position of a servo motor
-  - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.2/accel_to_servo.zip)
+  - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.4/accel_to_servo.zip)
 
-#### [FSR -> LED color](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/fsr_to_ledcolor/README.md)
+#### [FSR -> LED color](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/fsr_to_ledcolor/README.md)
   - **Description:** apply continuous pressure onto an FSR, yielding different color fading in an RGB LED
-  - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.3/fsr_to_ledcolor.zip)
+  - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.4/fsr_to_ledcolor.zip)
 
-#### [Button Send on change](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/basic_button_soc/README.md)
+#### [Button Send on change](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/button_send_on_change/README.md)
   - **Description:** Send a value to the Particle cloud only when a value changes within a `loop()`
-  - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.4/basic_button_soc.zip)
+  - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.4/button_send_on_change.zip)
 
-#### [Potentiometer -> OLED](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/potentiometer_to_oled/README.md)
-  - **Description:** Display the value of a potentiometer on an OLED screen via the I2C bus
-  - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.5/potentiometer_to_oled.zip)
-
-#### [Publish/Subsribe introduction](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/publish_subscribe/README.md)
+#### [Publish/Subsribe introduction](https://github.com/Berkeley-MDes/tdf-fa24-equilet/blob/main/_tutorials/demos_particle_workbench/publish_subscribe/README.md)
   - **Description:** Get your clouds dirty with Particle.io's publish/subscribe model
-  - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.6/publish_subscribe.zip)
+  - **Download** associated files [here](https://github.com/Berkeley-MDes/24f-desinv-202/releases/download/1.4/publish_subscribe.zip)
+
 ---
 
 ## General software links
