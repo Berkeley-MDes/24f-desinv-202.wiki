@@ -36,7 +36,7 @@ _Use this option if you are creating a new project from scratch!_
     - Cleaning can take some time, so please be patient
   - Particle Workbench clean:
     - type `command-shift-p` to expose the command palette 
-    - type `Particle: clean application & DeviceOS`, then hit `enter`
+    - type `>Particle: clean application & DeviceOS`, then hit `enter`
 
 ## Setting a project up
 
